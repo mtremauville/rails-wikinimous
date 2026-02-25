@@ -7,3 +7,11 @@
 #   ["Action", "Comedy", "Drama", "Horror"].each do |genre_name|
 #     MovieGenre.find_or_create_by!(name: genre_name)
 #   end
+require 'faker'
+# generate 10 articles
+(1..10).each do |article|
+    Article.create(
+    title: Faker::TvShows::GameOfThrones.quote,
+    content: Faker::TvShows::Stargate.quote
+    )
+end
